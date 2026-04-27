@@ -1,0 +1,6 @@
+{
+  "name": "Exchange Student Expense Tracker",
+  "description": "A clean, simple web app for exchange students to track daily expenses with multi-currency support and automatic conversion to a home currency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
